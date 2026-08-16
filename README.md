@@ -3,6 +3,9 @@
 ### 📌 Project Overview
 This project analyzes streaming movie catalogs to understand what drives content success across two key dimensions: **Perceived Quality** (IMDb Ratings) and **Commercial Scale** (Watch Hours). Using an end-to-end Data Science pipeline, the project extracts actionable catalog insights to guide content acquisition and optimization.
 
+### 📊 Data Source
+The dataset used in this project is sourced from **Kaggle**: [Streaming Content Catalog (Netflix, Prime, Disney)](https://www.kaggle.com/datasets/meruvakodandasuraj/streaming-content-catalog-netflix-prime-disney) created by **Meruva Kodanda Suraj**.
+
 ### 🛠️ Data Pipeline & Workflow
 
 * **ETL & Data Cleaning:** Focused the analysis on Feature Films (removing incomplete TV show records), binned 18 languages into 4 key geographical regions, applied One-Hot Encoding for categorical variables, and handled missing values using median imputation.
