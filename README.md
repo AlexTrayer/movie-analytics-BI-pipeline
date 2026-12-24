@@ -9,8 +9,8 @@ The dataset used in this project is sourced from **Kaggle**: [Streaming Content 
 ### 🛠️ Data Pipeline & Workflow
 
 * **ETL & Data Cleaning:** Focused the analysis on Feature Films (removing incomplete TV show records), binned 18 languages into 4 key geographical regions, applied One-Hot Encoding for categorical variables, and handled missing values using median imputation.
-* **Exploratory Data Analysis (EDA):** Identified key distribution patterns—IMDb ratings follow a normal distribution, while watch hours exhibit a heavy right-skew (viral hit pattern). Correlation analysis revealed a surprisingly weak relationship between budget and user ratings.
-* **Predictive Modeling:** Built a standardized ML pipeline (60/20/20 split) using **Multiple Linear Regression** to extract interpretable rating factors, and **Random Forest Regressors** (with log transformation) to model viewership volume and non-linear feature interactions.
+* **Exploratory Data Analysis (EDA):** Identified key distribution patterns: IMDb ratings follow a normal distribution, while watch hours exhibit a heavy right-skew (a few big hits get most of the viewing). Correlation analysis revealed almost no relationship between budget and user ratings (-0.004).
+* **Predictive Modeling:** Built a standardized ML pipeline (60/20/20 split) using **Multiple Linear Regression** to extract interpretable rating factors, and **Random Forest Regressors** to look for non-linear patterns in both ratings and watch hours. For watch hours, I also tested the models without the top 5% biggest hits and with a log transformation.
 
 ### 💡 Key Takeaways & Strategic Insights
 
@@ -22,14 +22,14 @@ The dataset used in this project is sourced from **Kaggle**: [Streaming Content 
 ### 💻 Tools & Technologies
 
 * **Language:** Python
-* **Data Processing & EDA:** Pandas, NumPy, Matplotlib, Seaborn
+* **Data Processing & EDA:** Pandas, NumPy, Matplotlib, Seaborn, Statsmodels
 * **Machine Learning:** Scikit-Learn (Linear Regression, Random Forest, Feature Engineering, Metrics)
 * **Environment:** Jupyter Notebooks, Git & GitHub
 
 ### 🚀 How to Run
 
 1. Clone the repository.
-2. Place the raw dataset CSV files inside the `data/` directory.
+2. The dataset files are already in the `data/` directory, so there's nothing to download.
 3. Run the Jupyter Notebooks sequentially:
    * `Final Project-ET&EDA.ipynb`
    * `Final Project-ML.ipynb`
