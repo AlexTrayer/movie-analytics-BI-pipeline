@@ -1,10 +1,12 @@
 ## Streaming Content Strategy: IMDb Ratings vs. Viewership 🎬
 
 ### 📌 Project Overview
-This project analyzes streaming movie catalogs to understand what drives content success across two key dimensions: **Perceived Quality** (IMDb Ratings) and **Commercial Scale** (Watch Hours). Using an end-to-end Data Science pipeline, the project extracts actionable catalog insights to guide content acquisition and optimization.
+This project analyzes streaming movie catalogs to understand what drives content success across two key dimensions: **Perceived Quality** (IMDb Ratings) and **Commercial Scale** (Watch Hours). Using an end-to-end Data Science pipeline, it checks how much of each can be explained by what we know about a movie, such as its budget, genre, platform, country and awards.
 
 ### 📊 Data Source
 The dataset used in this project is sourced from **Kaggle**: [Streaming Content Catalog (Netflix, Prime, Disney)](https://www.kaggle.com/datasets/meruvakodandasuraj/streaming-content-catalog-netflix-prime-disney) created by **Meruva Kodanda Suraj**.
+
+**Note:** The insights are based on this dataset only and may not reflect the actual streaming market.
 
 ### 🛠️ Data Pipeline & Workflow
 
@@ -14,10 +16,11 @@ The dataset used in this project is sourced from **Kaggle**: [Streaming Content 
 
 ### 💡 Key Takeaways & Strategic Insights
 
-* **The "Streaming Paradox" (Quality vs. Viewership):** Comparing interpretable Linear Models against Random Forest Regressors mathematically proved that IMDb ratings and Watch Hours are driven by completely decoupled factors. A high rating does not guarantee viral scale.
-* **Budget & Geography as Statistical Noise:** Feature importance and weight analysis revealed near-zero correlation between production budget/runtime and IMDb ratings. Production origin matters far less for quality than distributor prestige (e.g., HBO Max, Apple TV+).
+* **The "Streaming Paradox" (Quality vs. Viewership):** Comparing interpretable Linear Models against Random Forest Regressors showed that the features that help explain IMDb ratings don't help explain Watch Hours. A high rating does not guarantee viral scale.
+* **Budget & Geography as Statistical Noise:** A bigger budget, a longer runtime or a different country didn't lead to better ratings in this data. Movies on Apple TV+ and HBO Max had slightly higher average IMDb ratings (7.1 and 7.0 out of 10) than those on the other platforms (about 6.8).
+* **Awards and Ratings:** Award-winning movies had higher ratings (7.9 compared to 6.6), but about the same watch hours. The data doesn't show whether awards lead to higher ratings or the other way around.
 * **Capturing Viral Scale (Power-Law Viewership):** Log-transformed Tree models successfully captured non-linear viewership spikes, identifying high-performing regional drivers (e.g., Turkish releases) that generate extreme engagement despite making up under 3% of catalog inventory.
-* **Data-Driven Acquisition ROI:** Streamers can maximize acquisition ROI by shifting budget away from high-cost, saturated generic genres toward underserved, high-demand regional categories.
+* **The Economic Angle:** Watch hours have economic value, because engaged viewers are more likely to keep paying for their subscription. A bigger budget didn't come with more watch hours here, so spending more on a production isn't a safe way to grow viewership.
 
 ### 💻 Tools & Technologies
 
